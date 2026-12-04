@@ -1,0 +1,3 @@
+mark_id,mark_type,visual_variable,semantic_role,linked_field,verification
+M01,node,position,阶段顺序,sequence,示意
+M02,arrow,direction,流程方向,relationship_type,示意

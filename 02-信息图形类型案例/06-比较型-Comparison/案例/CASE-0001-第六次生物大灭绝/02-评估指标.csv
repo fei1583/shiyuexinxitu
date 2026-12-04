@@ -1,0 +1,4 @@
+indicator_id,indicator_name,definition,unit,source,availability
+I01,时间范围,事件发生时间,Ma,地质文献,待补
+I02,受影响类群,受影响分类群,分类单元,科学文献,待补
+I03,估算损失比例,来源明确的灭绝比例,百分比,综述或原始研究,待补

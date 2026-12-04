@@ -1,0 +1,6 @@
+from_stage,to_stage,relationship_type,condition,notes
+S01,S02,sequence,,阶段顺序
+S02,S03,sequence,,阶段顺序
+S03,S04,sequence,,阶段顺序
+S04,S05,sequence,,阶段顺序
+S04,S02,feedback,证据不足,返回补充资料
