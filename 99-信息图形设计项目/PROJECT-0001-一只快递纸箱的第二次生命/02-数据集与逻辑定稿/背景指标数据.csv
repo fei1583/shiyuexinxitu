@@ -1,0 +1,4 @@
+indicator_id,indicator_name,value,unit,reference_year,geographic_scope,statistical_object,source_publisher,source_url,source_note,usage_boundary
+B01,快递业务量,1750.8,亿件,2024,中国大陆,全国快递业务累计量,国家邮政局,https://www.spb.gov.cn/gjyzj/c100276/202501/460d02f2e54c4d0ebbba3a4f431d0042.shtml,国家邮政局公布2024年邮政行业运行情况,仅作行业规模背景；不等同于纸箱数量
+B02,质量完好的瓦楞纸箱年回收复用量,8,亿个以上,2024年底,中国大陆,全行业年度回收复用质量完好的瓦楞纸箱数量,国家邮政局,https://www.spb.gov.cn/gjyzj/c100201/202508/d200d551364647f6aaf93ad51db7470e.shtml,国家邮政局发布信息使用“超8亿个”表述,不是回收率也不是单只纸箱循环次数
+B03,质量完好的瓦楞纸箱年回收复用量,8.2,亿个以上,2023,中国大陆,全行业年度回收复用质量完好的瓦楞纸箱数量,国家邮政局,https://www.spb.gov.cn/gjyzj/c100015/c100016/202401/fcf7fc41fa164b42bad918ec08e4d22a.shtml,国家邮政局公布2023年行业绿色发展情况,跨年比较前需核对统计口径
