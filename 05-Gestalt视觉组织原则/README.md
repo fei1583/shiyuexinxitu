@@ -1,8 +1,8 @@
 # 05｜Gestalt 视觉组织原则案例库
 
-**本目录采用 8 类常见视觉组织原则，每类 2 个案例，共 16 个案例分析。** 格式塔原则没有全球唯一、固定的条目数量；若课程教师提供指定清单，应以教师版本为准。
+**本目录保留原有8类常见视觉组织原则、16个课程案例分析，并补充12条规则体系与5件真实作品的外部研究档案。** Gestalt原则没有全球唯一、固定的条目数量；若课程教师提供指定清单，应以教师版本为准。
 
-## 案例目录
+## 原有课程案例
 1. [接近原则 Proximity](./GESTALT-01-Proximity.md)
 2. [相似原则 Similarity](./GESTALT-02-Similarity.md)
 3. [连续原则 Continuity](./GESTALT-03-Continuity.md)
@@ -11,6 +11,12 @@
 6. [连接原则 Connectedness](./GESTALT-06-Connectedness.md)
 7. [图形—背景原则 Figure-Ground](./GESTALT-07-Figure-Ground.md)
 8. [对称与良好形态原则 Symmetry & Prägnanz](./GESTALT-08-Symmetry-Pragnanz.md)
+
+## 12条规则库
+[打开规则库](./01-规则库/)，包含接近、相似、良好连续、共同命运、共同区域、连接、同步、闭合、对称、平行、图底关系与良好形态原则。
+
+## 外部作品研究
+[Gestalt 外部案例研究档案](./03-外部案例研究/README.md)：5件真实作品，包括伦敦地铁图、Wind Map、Dear Data、OneZoom 与 A Year in Flights。每篇记录具体可见的组织机制、设计方法和证据边界。
 
 ## 统一分析维度
 - 原则定义与知觉机制；
