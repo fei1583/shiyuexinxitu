@@ -1,4 +1,9 @@
-indicator_id,indicator_name,value,unit,reference_year,geographic_scope,statistical_object,source_publisher,source_url,source_note,usage_boundary
-B01,快递业务量,1750.8,亿件,2024,中国大陆,全国快递业务累计量,国家邮政局,https://www.spb.gov.cn/gjyzj/c100276/202501/460d02f2e54c4d0ebbba3a4f431d0042.shtml,国家邮政局公布2024年邮政行业运行情况,仅作行业规模背景；不等同于纸箱数量
-B02,质量完好的瓦楞纸箱年回收复用量,8,亿个以上,2024年底,中国大陆,全行业年度回收复用质量完好的瓦楞纸箱数量,国家邮政局,https://www.spb.gov.cn/gjyzj/c100201/202508/d200d551364647f6aaf93ad51db7470e.shtml,国家邮政局发布信息使用“超8亿个”表述,不是回收率也不是单只纸箱循环次数
-B03,质量完好的瓦楞纸箱年回收复用量,8.2,亿个以上,2023,中国大陆,全行业年度回收复用质量完好的瓦楞纸箱数量,国家邮政局,https://www.spb.gov.cn/gjyzj/c100015/c100016/202401/fcf7fc41fa164b42bad918ec08e4d22a.shtml,国家邮政局公布2023年行业绿色发展情况,跨年比较前需核对统计口径
+indicator_id,indicator_name,value,unit,reference_period,geographic_scope,statistical_object,publisher,source_id,source_url,interpretation,limitation,use_in_final
+B01,快递业务量,1750.8,亿件,2024年度,中国大陆,全国快递业务累计量,国家邮政局,S01,https://www.spb.gov.cn/gjyzj/c100276/202501/460d02f2e54c4d0ebbba3a4f431d0042.shtml,快递行业规模背景,不等于纸箱数量或纸箱消耗量,可用作行业背景
+B02,完好瓦楞纸箱回收复用量,8.2,亿个以上,2023年度,中国大陆,全国回收复用质量完好的瓦楞纸箱,国家邮政局,S02,https://www.spb.gov.cn/gjyzj/c100201/202402/9206c468168740d991668eb6fccefb24.shtml,行业回收复用实践规模,不是回收率且不是单只纸箱循环次数,可用并注明“超8.2亿个”
+B03,包装废弃物回收装置,10,万个以上,截至2024年底,中国大陆,全国邮政网点设置的包装废弃物回收装置,国家邮政局,S03,https://www.spb.gov.cn/gjyzj/c100201/202505/2742cbb13e1a42d68afd1f540d0f8391.shtml,回收基础设施规模,不是纸箱回收数量,可选用
+B04,邮政网点回收复用瓦楞纸箱,2,亿个以上,2024年度,中国大陆邮政网点,邮政网点年度回收复用瓦楞纸箱数量,国家邮政局,S03,https://www.spb.gov.cn/gjyzj/c100201/202505/2742cbb13e1a42d68afd1f540d0f8391.shtml,限定在邮政网点的年度实践数量,不可与全行业统计混为同一口径,可选用并注明“邮政网点”
+B05,完好瓦楞纸箱年回收复用量,8,亿个以上,截至2024年底/年度表述,中国大陆,行业年回收复用质量完好的瓦楞纸箱数量,国家邮政局,S04,https://gd.spb.gov.cn/gdsyzglj/c106408/c106414/202508/cd96f42dd79e4b9c96aff2252e6f0dbd.shtml,行业实践背景的另一公开表述,统计口径与网点2亿个不同且不宜直接做同比,谨慎使用
+B06,草图回收利用率,85,%,草图标注年份2023,未说明,统计对象和分母未说明,未知,无,无,无可验证定义,来源和分母缺失,删除
+B07,草图碳排放减少,40,%,草图未明确,未说明,比较基准和系统边界未说明,未知,无,无,无可验证生命周期评价依据,缺少功能单位和情景,删除
+B08,草图资源节约,60,%,草图未明确,未说明,资源种类与基准情景未说明,未知,无,无,无可验证计算方法,指标含义不明确,删除
