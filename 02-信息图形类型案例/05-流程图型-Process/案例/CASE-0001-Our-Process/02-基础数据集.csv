@@ -1,0 +1,6 @@
+stage_id,stage_name,sequence,stage_type,input,activity,output
+S01,Brief,1,阶段,项目需求,明确目标与约束,任务简报
+S02,Research,2,阶段,任务简报,搜集并核验资料,来源清单
+S03,Study,3,阶段,来源清单,分析问题与证据,分析结论
+S04,Proposals,4,阶段,分析结论,形成备选方案,方案稿
+S05,Delivery,5,阶段,确认方案,制作与交付,交付成果

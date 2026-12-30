@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#555"/></marker><style>
+.title{font:700 34px sans-serif;fill:#252525}.sub{font:20px sans-serif;fill:#555}.box{fill:#f5f2eb;stroke:#555;stroke-width:2.5;rx:18}.node{font:700 23px sans-serif;fill:#222;text-anchor:middle}.small{font:18px sans-serif;fill:#444;text-anchor:middle}.arrow{fill:none;stroke:#555;stroke-width:3.5;marker-end:url(#arrow)}.branchA{fill:#eef3ec;stroke:#66836b;stroke-width:2.5;rx:16}.branchB{fill:#edf1f4;stroke:#668093;stroke-width:2.5;rx:16}.labelA{font:700 20px sans-serif;fill:#426449;text-anchor:middle}.labelB{font:700 20px sans-serif;fill:#4d687c;text-anchor:middle}
+</style></defs>
+<rect width="1600" height="920" fill="#fbfaf6"/>
+<text x="800" y="58" class="title" text-anchor="middle">一只快递纸箱的生命周期｜双路径逻辑示意</text>
+<text x="800" y="92" class="sub" text-anchor="middle">拆封后先判断状态，再进入直接复用或材料回收路径</text>
+<rect x="620" y="135" width="360" height="76" class="box"/><text x="800" y="181" class="node">装载商品</text>
+<path d="M800 211 V250" class="arrow"/>
+<rect x="620" y="252" width="360" height="76" class="box"/><text x="800" y="298" class="node">封箱</text>
+<path d="M800 328 V367" class="arrow"/>
+<rect x="620" y="369" width="360" height="76" class="box"/><text x="800" y="415" class="node">运输配送</text>
+<path d="M800 445 V484" class="arrow"/>
+<rect x="620" y="486" width="360" height="76" class="box"/><text x="800" y="532" class="node">收件拆封</text>
+<path d="M800 562 V600" class="arrow"/>
+<path d="M800 600 L800 628 L410 628 L410 660 M800 628 L1190 628 L1190 660" class="arrow"/>
+<rect x="220" y="660" width="380" height="72" class="branchA"/><text x="410" y="705" class="node">适合再次使用</text>
+<rect x="1000" y="660" width="380" height="72" class="branchB"/><text x="1190" y="705" class="node">不适合再次使用</text>
+<text x="410" y="755" class="labelA">A｜直接复用</text><text x="1190" y="755" class="labelB">B｜材料回收</text>
+<path d="M410 732 V785" class="arrow"/><path d="M1190 732 V785" class="arrow"/>
+<rect x="220" y="790" width="380" height="70" class="branchA"/><text x="410" y="833" class="node">清理整理 → 再次装载</text>
+<rect x="1000" y="790" width="380" height="70" class="branchB"/><text x="1190" y="818" class="node">分类回收 → 压平整理</text><text x="1190" y="844" class="small">→ 分拣打包 → 再生处理</text>
+<path d="M410 860 V885 H800 V170" class="arrow" opacity=".0"/>
+<text x="410" y="895" class="small">回接后续寄递使用</text>
+<text x="1190" y="895" class="small">形成再生纸材料，进入后续纸制品生产</text>
+</svg>

@@ -1,0 +1,4 @@
+indicator_id,indicator_name,definition,unit,aggregation_method,source_url,verification_status
+A01,都市圈企业数量,归属都市圈的榜单企业数,家,按metro_id计数,,待核验
+A02,都市圈营收总额,都市圈企业营收汇总,原币或统一币种,按metro_id求和,,待核验
+A03,企业平均营收,营收总额除以企业数,统一币种,平均值,,待核验
